@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<main id="main">
+    <article class="post">
+      <header class="page-hero post-head dark">
+        <span class="reg reg--tr" aria-hidden="true">+</span>
+        <div class="wrap">
+          <p class="kicker">The Zone Report</p>
+          <h1>{{ page.title | escape }}</h1>
+          <p class="post-meta"><span>From the Surgehall coaches</span><span>{{ page.date | date: "%B %-d, %Y" }}</span></p>
+        </div>
+      </header>
+      <div class="zonebar"></div>
+
+      <div class="wrap post-wrap">
+        <figure class="post-lead">
+          <img src="{{ '/assets/' | append: page.cover | relative_url }}" alt="{{ page.alt | escape }}" width="800" height="500">
+        </figure>
+
+        <div class="post-body">
+          {{ content }}
+        </div>
+
+        <a class="post-back" href="{{ '/blog/' | relative_url }}"><span class="arr" aria-hidden="true">&larr;</span> Back to The Zone Report</a>
+      </div>
+    </article>
+  </main>
